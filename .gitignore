@@ -1,0 +1,40 @@
+# Ignore compiled files
+*.o
+*.out
+*.exe
+*.dll
+*.so
+
+# IDE and editor files
+.vscode/
+.idea/
+*.code-workspace
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Build directories
+build/
+dist/
+cmake-build-debug/
+cmake-build-release/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Output files
+diet_plan.txt
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+__pycache__/
+*.pyc
+
+# Project-specific
+.env
+config.local.txt
